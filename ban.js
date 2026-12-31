@@ -7,10 +7,26 @@ window.BAN = {
       "url": "https://github.com/longngamtamquoc/longngamtamquoc.github.io/releases/download/v1.0.3/LongNgamTamQuoc-1.0.3.apk",
       "co": 1218410004,
       "sha256": "f51b82c4d8de6f31ce5481688297f428ff0f76e911d06658097088921242941b"
+    },
+    "windows": {
+      "url": "https://github.com/longngamtamquoc/longngamtamquoc.github.io/releases/download/v1.0.3/LongNgamTamQuoc-1.0.3-windows.zip",
+      "co": 1165888184,
+      "sha256": "e33b4d79b5294c7355294880a3fe31f4838d9856a36d99d940882efffb64ed8d"
+    },
+    "mac": {
+      "url": "https://github.com/longngamtamquoc/longngamtamquoc.github.io/releases/download/v1.0.3/LongNgamTamQuoc-1.0.3-mac.zip",
+      "co": 1174795536,
+      "sha256": "56d0f2faee33d40623828d30cfa2e9604255e73e8b871a1c658ded4abbb9ba97"
     }
   },
   "fanpage": "https://www.facebook.com/profile.php?id=61598330633150",
   "tin": [
+    {
+      "loai": "Phiên bản",
+      "ngay": "31/12",
+      "ten": "Có thêm bản cho Windows và máy Mac",
+      "chu": "Cùng phiên bản 1.0.3 với Android. Đăng nhập cùng tài khoản thì nhân vật trên điện thoại và máy tính là một. Cách cài ở mục Cài đặt bên dưới."
+    },
     {
       "loai": "Phiên bản",
       "ngay": "31/12",
