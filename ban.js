@@ -25,7 +25,7 @@ window.BAN = {
       "loai": "Phiên bản",
       "ngay": "31/12",
       "ten": "Có thêm bản cho Windows và máy Mac",
-      "chu": "Cùng phiên bản 1.0.3 với Android. Đăng nhập cùng tài khoản thì nhân vật trên điện thoại và máy tính là một. Cách cài ở mục Cài đặt bên dưới."
+      "chu": "Cùng phiên bản 1.0.3 với Android. Đăng nhập cùng tài khoản thì nhân vật trên điện thoại và máy tính là một. Cách cài ở mục Cài đặt."
     },
     {
       "loai": "Phiên bản",

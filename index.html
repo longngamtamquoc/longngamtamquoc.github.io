@@ -4,132 +4,87 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Long Ngâm Tam Quốc · Tải game</title>
-<meta name="description" content="Game chiến thuật Tam Quốc theo lượt: chiêu mộ danh tướng, dàn trận, dựng thành, tranh thiên hạ. Tải cho Android, Windows và máy Mac.">
+<meta name="description" content="Tải và cài đặt Long Ngâm Tam Quốc cho Android, Windows và máy Mac.">
 <meta property="og:title" content="Long Ngâm Tam Quốc">
 <meta property="og:description" content="Game chiến thuật Tam Quốc theo lượt. Tải cho Android, Windows và máy Mac.">
-<meta property="og:image" content="https://longngamtamquoc.github.io/anh/chia_se.jpg">
-<meta name="theme-color" content="#170f0c">
-<link rel="icon" href="anh/icon.png">
+<meta property="og:image" content="https://longngamtamquoc.github.io/hinh/chia_se.jpg">
+<meta name="theme-color" content="#eef0ee">
+<link rel="icon" href="hinh/icon.png">
 <link rel="stylesheet" href="trang.css">
 </head>
 <body>
-<header class="thanh">
+<header class="dau" id="dau">
   <nav aria-label="Mục chính">
-    <a href="#tin">Tin tức</a><a href="#tinhnang">Tính năng</a><a href="#tuong">Danh tướng</a>
-    <a class="hieu" href="#dau" aria-label="Về đầu trang"><img src="anh/logo.webp" alt="Long Ngâm Tam Quốc" width="640" height="324"></a>
-    <a href="#caidat">Cài đặt</a><a href="#hoidap">Hỏi đáp</a><a data-fanpage>Fanpage</a>
+    <a href="#caidat">Cách cài đặt</a><a href="#hoidap">Hỏi đáp</a><a data-fanpage>Fanpage</a>
   </nav>
+  <div class="mo">
+    <img class="logo" src="hinh/logo_muc.webp" alt="Long Ngâm Tam Quốc" width="640" height="323">
+    <h1>Game chiến thuật Tam Quốc theo lượt</h1>
+    <div class="tai" id="tai">
+      <a data-tai="android"><b>Tải cho Android</b><small></small></a>
+      <a data-tai="windows"><b>Tải cho Windows</b><small></small></a>
+      <a data-tai="mac"><b>Tải cho máy Mac</b><small></small></a>
+    </div>
+    <p id="ghi"></p>
+  </div>
 </header>
 
 <main>
-<section class="dau" id="dau">
-  <img class="nv nv1" src="anh/nv1.webp" alt="" width="575" height="640">
-  <img class="nv nv2" src="anh/nv2.webp" alt="" width="603" height="650">
-  <div class="giua">
-    <h1>Loạn thế đã mở,<br>chúa công đâu?</h1>
-    <p class="dai">Game chiến thuật Tam Quốc theo lượt</p>
-    <div class="tai" id="tai">
-      <a class="nut xanh" data-tai="android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4.5-4.5M12 14 7.5 9.5M4 17v3h16v-3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Tải cho Android</b><small></small></a>
-      <a class="nut lam" data-tai="windows"><b>Tải cho Windows</b><small></small></a>
-      <a class="nut dong" data-tai="mac"><b>Tải cho máy Mac</b><small></small></a>
-      <a class="nut do" data-fanpage><b>Vào fanpage</b><small>Hỏi đáp, ủng hộ</small></a>
-    </div>
-    <p class="ghi" id="ghi"></p>
-  </div>
-</section>
-
-<section class="giay" id="tin">
-  <div class="khung">
-    <h2>Tin tức</h2>
-    <div class="haicot">
-      <div class="tranh" id="tranh" role="group" aria-label="Tranh giới thiệu"></div>
-      <div class="bang">
-        <div class="tabs" id="tinTab" role="tablist"></div>
-        <ul id="tinDs"></ul>
-      </div>
-    </div>
-    <div class="bonthe">
-      <a href="#android" style="--a:url(anh/tranh4.webp)"><h3>Cài trên Android</h3><span>Xem cách cài</span></a>
-      <a href="#windows" style="--a:url(anh/tranh2.webp)"><h3>Cài trên Windows</h3><span>Xem cách cài</span></a>
-      <a href="#mac" style="--a:url(anh/tranh1.webp)"><h3>Cài trên máy Mac</h3><span>Xem cách cài</span></a>
-      <a href="#capnhat" style="--a:url(anh/tranh3.webp)"><h3>Cập nhật game</h3><span>Xem cách làm</span></a>
-    </div>
-  </div>
-</section>
-
-<section class="toi" id="tinhnang">
-  <div class="khung">
-    <h2>Trong game có gì</h2>
-    <div class="xem">
-      <div class="muc" id="mucNut" role="tablist" aria-label="Tính năng"></div>
-      <figure><img id="mucAnh" alt="" width="1280" height="720"><figcaption id="mucChu"></figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section class="giay" id="tuong">
-  <div class="khung">
-    <h2>Danh tướng</h2>
-    <p class="dan">Chọn phe của bạn. Mỗi tướng có tuyệt kỹ riêng.</p>
-    <div class="phe" id="phe" role="tablist" aria-label="Phe"></div>
-    <ul class="mat" id="mat"></ul>
-  </div>
-</section>
-
-<section class="giay caidat" id="caidat">
+<section class="muc" id="caidat">
   <div class="khung">
     <h2>Cách cài đặt</h2>
-    <div class="haicot deu">
-      <article id="android"><h3>Android</h3>
-        <ol>
-          <li>Bấm <b>Tải cho Android</b> và chờ tải xong. Nên dùng Wi-Fi.</li>
-          <li>Mở file vừa tải trong mục Tải xuống.</li>
-          <li>Máy hỏi thì cho phép trình duyệt <b>cài ứng dụng không rõ nguồn gốc</b>, rồi quay lại bấm Cài đặt.</li>
-          <li>Mở game, đăng ký tài khoản để nhân vật được lưu trên mạng.</li>
-        </ol>
-        <p>Cần Android 7.0 trở lên, máy 64-bit, còn trống khoảng 3 GB.</p>
-      </article>
-      <article id="windows"><h3>Windows</h3>
-        <ol>
-          <li>Bấm <b>Tải cho Windows</b> và chờ tải xong file zip.</li>
-          <li>Bấm chuột phải vào file, chọn <b>Giải nén tất cả</b> (Extract All). Đừng mở game ngay trong file zip.</li>
-          <li>Mở thư mục vừa giải nén, bấm đúp <b>LongNgamTamQuoc.exe</b>. Giữ file .pck nằm cạnh file này.</li>
-          <li>Windows hiện bảng cảnh báo thì bấm <b>Thông tin thêm</b> (More info), rồi <b>Vẫn chạy</b> (Run anyway).</li>
-          <li>Đăng nhập tài khoản để chơi tiếp nhân vật đang có trên điện thoại.</li>
-        </ol>
-        <p>Cần Windows 10 trở lên, bản 64-bit, card màn hình hỗ trợ OpenGL 3.3, còn trống khoảng 3 GB.</p>
-      </article>
-      <article id="mac"><h3>Máy Mac</h3>
-        <ol>
-          <li>Bấm <b>Tải cho máy Mac</b>, mở file zip để giải nén.</li>
-          <li>Kéo <b>Long Ngam Tam Quoc</b> vào thư mục Ứng dụng.</li>
-          <li>Mở game một lần. Máy sẽ chặn vì game chưa có trên App Store.</li>
-          <li>Vào <b>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật</b>, kéo xuống bấm <b>Vẫn mở</b>.</li>
-          <li>Đăng nhập tài khoản để chơi tiếp nhân vật đang có trên điện thoại.</li>
-        </ol>
-        <p>Cần macOS 11 trở lên (máy chip Intel: 10.15), còn trống khoảng 3 GB.</p>
-      </article>
-      <article id="capnhat"><h3>Cập nhật bản mới</h3>
-        <p>Có bản mới thì game tự báo ở màn đăng nhập. Bản sửa nhỏ tải ngay trong game. Khi cần tải bản cài mới, trên Android hãy <b>cài đè lên bản cũ, đừng gỡ game</b>; trên Windows và máy Mac thì chép bản mới thay bản cũ. Chưa đăng nhập tài khoản mà gỡ game là mất nhân vật.</p>
-      </article>
-    </div>
+    <div class="may" id="may" role="tablist" aria-label="Loại máy"></div>
+    <article id="android">
+      <ol>
+        <li>Bấm <b>Tải cho Android</b> và chờ tải xong. Nên dùng Wi-Fi.</li>
+        <li>Mở file vừa tải trong mục Tải xuống.</li>
+        <li>Máy hỏi thì cho phép trình duyệt <b>cài ứng dụng không rõ nguồn gốc</b>, rồi quay lại bấm Cài đặt.</li>
+        <li>Mở game, đăng ký tài khoản để nhân vật được lưu trên mạng.</li>
+      </ol>
+      <p>Cần Android 7.0 trở lên, máy 64-bit, còn trống khoảng 3 GB.</p>
+    </article>
+    <article id="windows">
+      <ol>
+        <li>Bấm <b>Tải cho Windows</b> và chờ tải xong file zip.</li>
+        <li>Bấm chuột phải vào file, chọn <b>Giải nén tất cả</b> (Extract All). Đừng mở game ngay trong file zip.</li>
+        <li>Mở thư mục vừa giải nén, bấm đúp <b>LongNgamTamQuoc.exe</b>. Giữ file .pck nằm cạnh file này.</li>
+        <li>Windows hiện bảng cảnh báo thì bấm <b>Thông tin thêm</b> (More info), rồi <b>Vẫn chạy</b> (Run anyway).</li>
+        <li>Đăng nhập tài khoản để chơi tiếp nhân vật đang có trên điện thoại.</li>
+      </ol>
+      <p>Cần Windows 10 trở lên, bản 64-bit, card màn hình hỗ trợ OpenGL 3.3, còn trống khoảng 3 GB.</p>
+    </article>
+    <article id="mac">
+      <ol>
+        <li>Bấm <b>Tải cho máy Mac</b>, mở file zip để giải nén.</li>
+        <li>Kéo <b>Long Ngam Tam Quoc</b> vào thư mục Ứng dụng.</li>
+        <li>Mở game một lần. Máy sẽ chặn vì game chưa có trên App Store.</li>
+        <li>Vào <b>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật</b>, kéo xuống bấm <b>Vẫn mở</b>.</li>
+        <li>Đăng nhập tài khoản để chơi tiếp nhân vật đang có trên điện thoại.</li>
+      </ol>
+      <p>Cần macOS 11 trở lên (máy chip Intel: 10.15), còn trống khoảng 3 GB.</p>
+    </article>
+    <aside id="capnhat">
+      <h3>Khi có bản mới</h3>
+      <p>Game tự báo ở màn đăng nhập. Bản sửa nhỏ tải ngay trong game. Khi cần tải bản cài mới, trên Android hãy <b>cài đè lên bản cũ, đừng gỡ game</b>; trên Windows và máy Mac thì chép bản mới thay bản cũ. Chưa đăng nhập tài khoản mà gỡ game là mất nhân vật.</p>
+      <p>Riêng ai còn giữ bản 1.0.2: gỡ bản cũ, cài bản mới rồi đăng ký lại tài khoản, vì dữ liệu chơi thử đã được làm mới.</p>
+    </aside>
   </div>
 </section>
 
-<section class="toi" id="hoidap">
-  <div class="khung hep">
-    <h2>Hỏi đáp</h2>
-    <details><summary>Có bản cho iPhone và iPad không?</summary><p>Hiện chưa có. Khi có, trang này và fanpage sẽ báo.</p></details>
-    <details><summary>Chơi có mất tiền không?</summary><p>Tải và chơi miễn phí. Ai muốn góp kinh phí phát triển game thì ủng hộ qua fanpage và nhận quà cảm ơn trong game.</p></details>
-    <details><summary>Đổi điện thoại có giữ được nhân vật không?</summary><p>Có, nếu bạn đã đăng ký tài khoản trong game. Đăng nhập cùng tài khoản ở máy mới là nhân vật về theo.</p></details>
-    <details><summary>Làm sao biết file tải không bị sửa?</summary><p>Chỉ tải ở trang này. Mã kiểm tra SHA-256 của từng file:</p><dl id="ma"></dl></details>
-    <details><summary>Game bị lỗi thì báo ở đâu?</summary><p>Trong game có hộp thư góp ý gửi kèm được ảnh chụp. Không vào được game thì nhắn fanpage, ghi rõ loại máy.</p></details>
+<section class="muc hai">
+  <div class="khung">
+    <div id="hoidap"><h2>Hỏi đáp</h2>
+      <details><summary>Có bản cho iPhone và iPad không?</summary><p>Hiện chưa có. Khi có, trang này và fanpage sẽ báo.</p></details>
+      <details><summary>Đổi điện thoại có giữ được nhân vật không?</summary><p>Có, nếu bạn đã đăng ký tài khoản trong game. Đăng nhập cùng tài khoản ở máy mới là nhân vật về theo.</p></details>
+      <details><summary>Làm sao biết file tải không bị sửa?</summary><p>Chỉ tải ở trang này. Mã kiểm tra SHA-256 của từng file:</p><dl id="ma"></dl></details>
+      <details><summary>Game bị lỗi thì báo ở đâu?</summary><p>Trong game có hộp thư góp ý gửi kèm được ảnh chụp. Không vào được game thì nhắn fanpage, ghi rõ loại máy.</p></details>
+    </div>
   </div>
 </section>
 </main>
 
 <footer>
-  <img src="anh/logo.webp" alt="" width="640" height="324">
+  <img src="hinh/logo.webp" alt="" width="640" height="324">
   <p><b>18+</b> Game dành cho người từ 18 tuổi. Chơi quá 180 phút một ngày sẽ ảnh hưởng xấu đến sức khỏe.</p>
   <p><a data-fanpage>Trang Facebook của game</a></p>
 </footer>
