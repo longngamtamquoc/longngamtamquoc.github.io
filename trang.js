@@ -7,7 +7,7 @@ document.querySelectorAll("[data-fanpage]").forEach(a=>{a.href=cho(B.fanpage);a.
 const co=n=>(n/1e9).toFixed(1).replace(".",",")+" GB";
 document.querySelectorAll("[data-tai]").forEach(a=>{const f=B.tai[a.dataset.tai],s=a.querySelector("small");
  if(f&&cho(f.url)){a.href=f.url;s.textContent=co(f.co)}else{a.setAttribute("aria-disabled","true");s.textContent="Sắp mở tải"}});
-const may=/Android/i.test(navigator.userAgent)?"":/iPhone|iPad/i.test(navigator.userAgent)?"Game chưa có bản cho iPhone và iPad. ":/Windows/i.test(navigator.userAgent)?"Game chưa có bản cho Windows. ":"";
+const may=/Android/i.test(navigator.userAgent)?"":/iPhone|iPad/i.test(navigator.userAgent)?"Game chưa có bản cho iPhone và iPad. ":/Windows/i.test(navigator.userAgent)?"Game chưa có bản cho Windows. ":/Macintosh/i.test(navigator.userAgent)?"Game chưa có bản cho máy Mac. ":"";
 $("ghi").textContent=may+(B.phien_ban?`Phiên bản ${B.phien_ban}, ngày ${B.ngay}. Nên tải bằng Wi-Fi.`:"Theo dõi fanpage để biết ngày mở tải.");
 for(const [k,t] of [["android","Android"],["mac","Máy Mac"]])if(B.tai[k])$("ma").append(el("dt",{textContent:t}),el("dd",{textContent:B.tai[k].sha256}));
 if(!$("ma").children.length)$("ma").append(el("dd",{textContent:"Sẽ có khi mở tải."}));
