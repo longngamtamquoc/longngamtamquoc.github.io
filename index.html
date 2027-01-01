@@ -3,22 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Long Ngâm Tam Quốc · Tải game</title>
-<meta name="description" content="Tải và cài đặt Long Ngâm Tam Quốc cho Android, Windows và máy Mac.">
+<title>Long Ngâm Tam Quốc · Tải game và sự kiện</title>
+<meta name="description" content="Tin tức, sự kiện, tải và cài đặt Long Ngâm Tam Quốc cho Android, Windows và máy Mac.">
 <meta property="og:title" content="Long Ngâm Tam Quốc">
 <meta property="og:description" content="Game chiến thuật Tam Quốc theo lượt. Tải cho Android, Windows và máy Mac.">
 <meta property="og:image" content="https://longngamtamquoc.github.io/hinh/chia_se.jpg">
 <meta name="theme-color" content="#eef0ee">
 <link rel="icon" href="hinh/icon.png">
-<link rel="stylesheet" href="trang.css?v=20261231b">
+<script>if(Date.now()<Date.parse("2027-03-01T00:00+07:00"))document.documentElement.className="tet"</script>
+<link rel="stylesheet" href="trang.css?v=20270101b">
 </head>
 <body>
 <header class="dau" id="dau">
+  <div class="canh" aria-hidden="true">
+    <img class="phao p1" src="hinh/phao_vang.webp" alt=""><img class="phao p2" src="hinh/phao_hong.webp" alt=""><img class="phao p3" src="hinh/phao_vang.webp" alt="">
+    <img class="hoa mai" src="hinh/mai.webp" alt=""><img class="hoa dao" src="hinh/dao.webp" alt="">
+    <img class="den d1" src="hinh/den.webp" alt=""><img class="den d2" src="hinh/den.webp" alt="">
+  </div>
   <nav aria-label="Mục chính">
-    <a href="#caidat">Cách cài đặt</a><a href="#hoidap">Hỏi đáp</a><a data-fanpage>Fanpage</a>
+    <a href="#tintuc">Tin tức</a><a href="#caidat">Cách cài đặt</a><a href="#hoidap">Hỏi đáp</a><a data-fanpage>Fanpage</a>
   </nav>
   <div class="mo">
-    <img class="logo" src="hinh/logo_muc.webp" alt="Long Ngâm Tam Quốc" width="640" height="323">
+    <img class="logo" id="logo" src="hinh/logo_muc.webp" alt="Long Ngâm Tam Quốc" width="640" height="323">
     <h1>Game chiến thuật Tam Quốc theo lượt</h1>
     <div class="tai" id="tai">
       <a data-tai="android"><b>Tải cho Android</b><small></small></a>
@@ -26,10 +32,26 @@
       <a data-tai="mac"><b>Tải cho máy Mac</b><small></small></a>
     </div>
     <p id="ghi"></p>
+    <a class="bao" id="bao" href="#tintuc" hidden></a>
   </div>
 </header>
 
 <main>
+<section class="muc" id="tintuc">
+  <div class="khung tin">
+    <div>
+      <h2 id="sk_ten"></h2>
+      <p class="dan" id="sk_chu"></p>
+      <div class="may" id="sk_may" role="tablist" aria-label="Máy chủ"></div>
+      <div id="sk_ds"></div>
+    </div>
+    <div>
+      <h2>Tin mới</h2>
+      <div id="tin"></div>
+    </div>
+  </div>
+</section>
+
 <section class="muc" id="caidat">
   <div class="khung">
     <h2>Cách cài đặt</h2>
@@ -88,7 +110,8 @@
   <p><b>18+</b> Game dành cho người từ 18 tuổi. Chơi quá 180 phút một ngày sẽ ảnh hưởng xấu đến sức khỏe.</p>
   <p><a data-fanpage>Trang Facebook của game</a></p>
 </footer>
-<script src="ban.js?v=20261231b"></script>
-<script src="trang.js?v=20261231b"></script>
+<script src="ban.js?v=20270101b"></script>
+<script src="chi_tiet.js?v=20270101b"></script>
+<script src="trang.js?v=20270101b"></script>
 </body>
 </html>
